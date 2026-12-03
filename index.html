@@ -22,7 +22,7 @@
       <div class="hero-copy">
         <div class="eyebrow"><span></span> CURATED OUTDOOR DIRECTORY · BOGOR</div>
         <h1>Find your next<br><em>family escape.</em></h1>
-        <p>Direktori camping & glamping di berbagai koridor Bogor. Bandingkan rating, cek area, lalu buka lokasi langsung di Google Maps.</p>
+        <p>Direktori camping & glamping di berbagai koridor Bogor. Bandingkan rating, akses mobil, listrik, harga, dan fasilitas alam; lalu buka lokasi langsung di Google Maps.</p>
         <a class="hero-cta" href="#explore">Jelajahi tempat <b>↓</b></a>
       </div>
       <div class="hero-art" role="img" aria-label="Ilustrasi pegunungan dan tenda camping">
@@ -41,12 +41,13 @@
 
     <section class="section" id="explore">
       <div class="section-heading">
-        <div><div class="eyebrow dark">THE CAMPING DIRECTORY</div><h2>Explore camping spots</h2><p>Filter tempat berdasarkan area dan kebutuhan keluarga.</p></div>
+        <div><div class="eyebrow dark">THE CAMPING DIRECTORY</div><h2>Explore camping spots</h2><p>Filter tempat berdasarkan area, kebutuhan keluarga, dan akses kendaraan. Detail akses/harga tersedia pada lokasi yang sudah diriset.</p></div>
         <div class="view-toggle"><button class="active" id="gridView">▦ Grid</button><button id="listView">☷ List</button></div>
       </div>
       <div class="filters">
         <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama tempat atau kecamatan…"></label>
         <select id="areaFilter" aria-label="Filter area"></select>
+        <select id="vehicleFilter" aria-label="Filter car camping"><option value="all">Semua akses kendaraan</option><option value="yes">Campervan / car camping</option><option value="researched">Sudah ada detail akses</option></select>
         <select id="familyFilter" aria-label="Filter family friendly"><option value="all">Semua kategori</option><option value="yes">Family-friendly</option><option value="unknown">Perlu verifikasi keluarga</option></select>
         <select id="sortFilter" aria-label="Urutkan"><option value="rating">Rating tertinggi</option><option value="reviews">Review terbanyak</option><option value="name">Nama A–Z</option></select>
       </div>

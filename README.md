@@ -45,3 +45,16 @@ Data tempat, rating, dan jumlah ulasan di `data.js` adalah data awal yang dirang
 
 ## Batasan
 Website ini frontend statis. Filter dan sorting berjalan di browser. Tidak ada login, database, booking, sinkronisasi rating otomatis, atau panel admin.
+
+
+## Expanded candidate list
+Versi expanded menambah kandidat dari direktori camping dan publikasi venue. Rating dan review count untuk kandidat baru sengaja dikosongkan sampai diverifikasi langsung. Kandidat bukan rekomendasi final; cek status operasional, akses, fasilitas anak, dan keamanan sebelum berangkat.
+
+
+## Update 3 Desember 2026
+- Direktori diperbarui menjadi 88 lokasi kandidat di 7 koridor Bogor.
+- Ditambahkan 5 lokasi: Pangkalan 39 Camping Ground, AuntyLa Nature Camp, Bukit Tani Mantoys, Clavo Hill Camp, dan Hopeland Camp.
+- Detail riset akses jalan, posisi mobil terhadap tenda, listrik, harga referensi, sungai, dan sawah ditampilkan pada panel **Info akses & fasilitas** untuk 12 lokasi.
+- Ditambahkan filter **Campervan / car camping** dan **Sudah ada detail akses**.
+- Informasi harga dan fasilitas merupakan snapshot riset, bukan data real-time. Konfirmasi ke pengelola sebelum berangkat.
+- Rating/review berasal dari listing Google Maps saat riset dan dapat berubah.
